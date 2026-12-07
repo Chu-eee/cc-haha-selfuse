@@ -9,7 +9,7 @@
       }
     },
     "version": "0.1.10",
-    "orientation": "portrait",
+    "orientation": "default",
     "scheme": "cchaha",
     "userInterfaceStyle": "automatic",
     "backgroundColor": "#FFFFFF",
